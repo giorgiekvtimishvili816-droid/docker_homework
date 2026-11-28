@@ -182,7 +182,7 @@ docker build -t python-docker-app .
 
 **სქრინშოთი:** ჩასვით ტერმინალის სურათი, სადაც ჩანს წარმატებული build.
 
-![Build image](screenshots/11-build.png)
+![Build image]([screenshots/11-build.png](https://github.com/giorgiekvtimishvili816-droid/docker_homework/blob/762eddd59794101f4dace94f4fca259d3d07cfa6/build%20docker%20app.png))
 
 ### ნაბიჯი 5. კონტეინერის გაშვება
 
